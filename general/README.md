@@ -43,6 +43,7 @@ Each file carries a `verification` front-matter block listing the primary source
 
 | Concept | ATT&CK |
 |---|---|
+| [ARTEX Agentic AI Attack Framework: Campaigns and Recurring Attack Pattern](threat-intelligence/artex-agentic-ai-attack-framework-campaigns.md) | T1588.007, T1190, T1199, T1110.003, T1606.002, T1505.003, T1098.001, T1098.003 |
 | [Cyber Kill Chain](threat-intelligence/cyber-kill-chain.md) | — |
 | [Cyber Threat Collection Sources (OSINT, Honeypots, Sandboxing)](threat-intelligence/cyber-threat-collection-sources.md) | — |
 | [Diamond Model of Intrusion Analysis](threat-intelligence/diamond-model-of-intrusion-analysis.md) | — |
